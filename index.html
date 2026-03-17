@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Computação em Nuvem — Explicação Simples</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #0b1220;
+        --card: rgba(255, 255, 255, 0.06);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.7);
+        --border: rgba(255, 255, 255, 0.14);
+        --accent: #7dd3fc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: radial-gradient(900px circle at 10% 10%, rgba(125, 211, 252, 0.22), transparent 50%),
+          radial-gradient(800px circle at 90% 30%, rgba(34, 197, 94, 0.18), transparent 55%),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 16px 64px;
+      }
+
+      header {
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        font-size: clamp(28px, 3.5vw, 42px);
+        letter-spacing: -0.02em;
+        margin: 0 0 10px;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        max-width: 70ch;
+      }
+
+      main {
+        margin-top: 22px;
+        padding: 22px 18px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        backdrop-filter: blur(10px);
+      }
+
+      h2 {
+        margin: 0 0 8px;
+        font-size: 20px;
+      }
+
+      p {
+        margin: 10px 0;
+        color: var(--text);
+        max-width: 80ch;
+      }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 18px;
+      }
+
+      li {
+        margin: 8px 0;
+      }
+
+      .tag {
+        display: inline-block;
+        font-size: 12px;
+        color: rgba(0, 0, 0, 0.82);
+        background: var(--accent);
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      footer {
+        margin-top: 16px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>O que é Computação em Nuvem?</h1>
+        <p class="subtitle">
+          Uma explicação simples: a nuvem permite usar recursos de TI pela internet — como armazenamento, servidores e
+          softwares — pagando conforme o uso, sem precisar comprar e manter toda a infraestrutura localmente.
+        </p>
+      </header>
+
+      <main>
+        <span class="tag">Conceito</span>
+        <h2>Definição</h2>
+        <p>
+          <strong>Computação em nuvem</strong> (cloud computing) é um modelo em que serviços de tecnologia são oferecidos
+          pela internet. Em vez de instalar tudo no seu computador ou manter um servidor na empresa, você acessa recursos
+          remotos em data centers (centros de dados) de provedores de nuvem.
+        </p>
+        <p>
+          Com isso, fica mais fácil <strong>escalar</strong> (aumentar ou diminuir recursos), melhorar a
+          <strong>disponibilidade</strong> e reduzir custos iniciais, já que você pode contratar apenas o que precisa,
+          quando precisa.
+        </p>
+
+        <span class="tag">Exemplos</span>
+        <h2>Exemplos de serviços em nuvem</h2>
+        <ul>
+          <li><strong>Armazenamento</strong>: Google Drive, OneDrive, Dropbox</li>
+          <li><strong>Hospedagem de sites e aplicações</strong>: AWS (EC2), Azure (App Service), Google Cloud (Compute Engine)</li>
+          <li><strong>Bancos de dados gerenciados</strong>: Amazon RDS, Azure SQL Database, Cloud SQL</li>
+          <li><strong>Mensageria e filas</strong>: Amazon SQS, Azure Service Bus, Pub/Sub</li>
+          <li><strong>Computação serverless</strong>: AWS Lambda, Azure Functions, Cloud Functions</li>
+          <li><strong>CDN e entrega de conteúdo</strong>: Cloudflare, Amazon CloudFront, Azure CDN</li>
+        </ul>
+
+        <footer>
+          Dica: para ver este site, abra o arquivo <strong>index.html</strong> no seu navegador.
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
